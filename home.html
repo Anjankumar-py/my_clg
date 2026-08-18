@@ -1,0 +1,3056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KPRIT | Kommuri Pratap Reddy Institute of Technology</title>
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #202020;
+    background: #fff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================================
+   VARIABLES
+========================================================= */
+
+:root {
+    --primary: #e31e24;
+    --primary-dark: #b51218;
+    --gold: #f6b51b;
+    --dark: #111827;
+    --dark2: #1f2937;
+    --light: #f5f7fa;
+    --text: #555;
+    --white: #fff;
+}
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+    background: #111827;
+    color: white;
+    padding: 8px 5%;
+    font-size: 13px;
+}
+
+.topbar-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.topbar a {
+    color: #fff;
+    margin-left: 18px;
+}
+
+.topbar a:hover {
+    color: var(--gold);
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+
+    min-height: 90px;
+    padding: 10px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 62px;
+    height: 62px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        #8c1015
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-weight: 900;
+    font-size: 19px;
+
+    border: 4px solid #f4c35d;
+}
+
+.logo-text h2 {
+    font-size: 18px;
+    line-height: 1.2;
+    color: var(--primary);
+}
+
+.logo-text p {
+    font-size: 11px;
+    color: #555;
+    max-width: 300px;
+}
+
+/* NAVIGATION */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+}
+
+.nav-links > li {
+    position: relative;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* DROPDOWN */
+
+.dropdown-menu {
+    position: absolute;
+
+    top: 30px;
+    left: 0;
+
+    width: 230px;
+
+    background: white;
+
+    display: none;
+
+    padding: 10px 0;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+
+    border-top: 3px solid var(--primary);
+
+    list-style: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 9px 18px;
+    font-size: 13px;
+}
+
+.dropdown-menu li a:hover {
+    background: #f7f7f7;
+}
+
+/* MENU BUTTON */
+
+.menu-btn {
+    display: none;
+
+    border: none;
+    background: none;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    color: var(--primary);
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 650px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.82),
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.25)
+        ),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 1250px;
+    width: 100%;
+
+    margin: auto;
+
+    padding: 70px 30px;
+
+    color: white;
+}
+
+.hero-tag {
+    display: inline-block;
+
+    background: var(--gold);
+    color: #111;
+
+    padding: 8px 16px;
+
+    border-radius: 4px;
+
+    font-weight: bold;
+    font-size: 13px;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.05;
+
+    max-width: 800px;
+
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 680px;
+
+    color: #eee;
+
+    font-size: 18px;
+
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 24px;
+
+    background: var(--primary);
+
+    color: white;
+
+    border-radius: 4px;
+
+    font-weight: 700;
+
+    margin-right: 8px;
+
+    border: 2px solid var(--primary);
+
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--primary);
+}
+
+/* =========================================================
+   QUICK LINKS
+========================================================= */
+
+.quick-links {
+    max-width: 1150px;
+
+    margin: -45px auto 0;
+
+    position: relative;
+    z-index: 10;
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+    background: white;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.12);
+}
+
+.quick-card {
+    padding: 25px 20px;
+
+    text-align: center;
+
+    border-right: 1px solid #eee;
+
+    transition: .3s;
+}
+
+.quick-card:last-child {
+    border-right: none;
+}
+
+.quick-card:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.quick-card .icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.quick-card h3 {
+    font-size: 16px;
+}
+
+.quick-card p {
+    font-size: 12px;
+    color: #777;
+}
+
+.quick-card:hover p {
+    color: white;
+}
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+section {
+    padding: 90px 6%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading .small {
+    color: var(--primary);
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    font-size: 13px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    margin: 8px 0;
+}
+
+.section-heading h2 span {
+    color: var(--primary);
+}
+
+.section-heading p {
+    color: var(--text);
+
+    max-width: 700px;
+
+    margin: auto;
+}
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.about-image {
+    min-height: 420px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            rgba(160,0,0,.15),
+            rgba(0,0,0,.25)
+        ),
+        url("https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80")
+        center/cover;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.15);
+}
+
+.about-text h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.about-text h2 span {
+    color: var(--primary);
+}
+
+.about-text p {
+    color: var(--text);
+    margin-bottom: 18px;
+}
+
+.about-list {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.about-list li {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.about-list li::before {
+    content: "✓";
+
+    color: var(--primary);
+
+    font-weight: bold;
+
+    margin-right: 10px;
+}
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats {
+    background:
+        linear-gradient(
+            90deg,
+            var(--primary-dark),
+            var(--primary)
+        );
+
+    color: white;
+
+    padding: 55px 6%;
+}
+
+.stats-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    text-align: center;
+}
+
+.stat {
+    border-right: 1px solid rgba(255,255,255,.3);
+}
+
+.stat:last-child {
+    border: none;
+}
+
+.stat h2 {
+    font-size: 42px;
+}
+
+.stat p {
+    font-weight: 600;
+}
+
+/* =========================================================
+   DEPARTMENTS
+========================================================= */
+
+.departments {
+    background: var(--light);
+}
+
+.department-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.department {
+    background: white;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+
+    transition: .3s;
+}
+
+.department:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.department-top {
+    height: 100px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            #8f1116
+        );
+
+    color: white;
+
+    font-size: 42px;
+}
+
+.department-content {
+    padding: 25px;
+}
+
+.department-content h3 {
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.department-content p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.department-content a {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: var(--primary);
+
+    font-weight: bold;
+}
+
+/* =========================================================
+   ADMISSIONS
+========================================================= */
+
+.admission {
+    background: #111827;
+    color: white;
+}
+
+.admission-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.admission h2 {
+    font-size: 42px;
+
+    margin-bottom: 20px;
+}
+
+.admission h2 span {
+    color: var(--gold);
+}
+
+.admission p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.admission-box {
+    background: white;
+
+    color: #222;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+.admission-box h3 {
+    color: var(--primary);
+
+    margin-bottom: 20px;
+}
+
+.admission-box ul {
+    list-style: none;
+}
+
+.admission-box li {
+    padding: 12px 0;
+
+    border-bottom: 1px solid #eee;
+}
+
+.admission-box li::before {
+    content: "→";
+
+    color: var(--primary);
+
+    font-weight: bold;
+
+    margin-right: 10px;
+}
+
+/* =========================================================
+   EVENTS
+========================================================= */
+
+.events {
+    background: white;
+}
+
+.event-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.event {
+    border: 1px solid #eee;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    transition: .3s;
+}
+
+.event:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 30px rgba(0,0,0,.1);
+}
+
+.event-image {
+    height: 180px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.event:nth-child(1) .event-image {
+    background-image:
+    url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80");
+}
+
+.event:nth-child(2) .event-image {
+    background-image:
+    url("https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80");
+}
+
+.event:nth-child(3) .event-image {
+    background-image:
+    url("https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80");
+}
+
+.event-content {
+    padding: 25px;
+}
+
+.event-date {
+    color: var(--primary);
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+.event h3 {
+    margin: 8px 0;
+}
+
+.event p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* =========================================================
+   CAMPUS
+========================================================= */
+
+.campus {
+    background: var(--light);
+}
+
+.campus-grid {
+    display: grid;
+
+    grid-template-columns: 1.3fr .7fr;
+
+    gap: 30px;
+}
+
+.campus-main {
+    min-height: 430px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.25),
+            rgba(0,0,0,.45)
+        ),
+        url("https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=1200&q=80")
+        center/cover;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    padding: 35px;
+
+    color: white;
+}
+
+.campus-main h2 {
+    font-size: 35px;
+}
+
+.campus-side {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.facility {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+    border: 1px solid #eee;
+}
+
+.facility-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.facility h3 {
+    margin-bottom: 5px;
+}
+
+.facility p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* =========================================================
+   PLACEMENTS
+========================================================= */
+
+.placements {
+    background: white;
+}
+
+.placement-banner {
+    background:
+        linear-gradient(
+            100deg,
+            #111827,
+            #263449
+        );
+
+    border-radius: 12px;
+
+    padding: 55px;
+
+    color: white;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+}
+
+.placement-banner h2 {
+    font-size: 40px;
+}
+
+.placement-banner h2 span {
+    color: var(--gold);
+}
+
+.placement-banner p {
+    color: #cbd5e1;
+
+    margin: 15px 0 25px;
+}
+
+.salary {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 15px;
+}
+
+.salary-card {
+    background: rgba(255,255,255,.08);
+
+    padding: 20px;
+
+    text-align: center;
+
+    border-radius: 7px;
+}
+
+.salary-card strong {
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 25px;
+}
+
+.salary-card span {
+    font-size: 12px;
+
+    color: #ddd;
+}
+
+/* =========================================================
+   LEADERSHIP
+========================================================= */
+
+.leadership {
+    background: var(--light);
+}
+
+.leader-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.leader {
+    background: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.leader-avatar {
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    margin: auto auto 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            #ff8a8d
+        );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 35px;
+}
+
+.leader h3 {
+    margin-bottom: 5px;
+}
+
+.leader p {
+    color: var(--primary);
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+    background: #111827;
+
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 60px;
+}
+
+.contact-info h2 {
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+.contact-info h2 span {
+    color: var(--gold);
+}
+
+.contact-info p {
+    color: #cbd5e1;
+
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+
+    gap: 15px;
+
+    margin: 20px 0;
+}
+
+.contact-item .ci {
+    font-size: 24px;
+}
+
+.contact-form {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 10px;
+}
+
+.contact-form h3 {
+    color: #222;
+
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    margin-bottom: 14px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 5px;
+
+    outline: none;
+
+    font-family: inherit;
+}
+
+.contact-form textarea {
+    height: 130px;
+
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: var(--primary);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #080c12;
+
+    color: white;
+
+    padding: 60px 6% 25px;
+}
+
+.footer-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+
+    gap: 40px;
+}
+
+.footer-col h3 {
+    color: var(--gold);
+
+    margin-bottom: 18px;
+}
+
+.footer-col p {
+    color: #9ca3af;
+
+    font-size: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin: 9px 0;
+
+    color: #9ca3af;
+
+    font-size: 14px;
+}
+
+.footer-col li:hover {
+    color: white;
+}
+
+.copyright {
+    max-width: 1200px;
+
+    margin: 45px auto 0;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #29303a;
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.75);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2000;
+
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-box {
+    background: white;
+
+    max-width: 500px;
+    width: 100%;
+
+    border-radius: 10px;
+
+    padding: 35px;
+
+    position: relative;
+
+    animation: popup .3s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close {
+    position: absolute;
+
+    right: 18px;
+    top: 12px;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    color: #555;
+}
+
+.modal-box h2 {
+    color: var(--primary);
+
+    margin-bottom: 15px;
+}
+
+.modal-box p {
+    color: #666;
+
+    margin-bottom: 20px;
+}
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+#topBtn {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+
+    background: var(--primary);
+
+    color: white;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    display: none;
+
+    z-index: 1000;
+
+    font-size: 20px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1000px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .about-grid,
+    .admission-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .department-grid,
+    .event-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .campus-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:750px) {
+
+    .topbar-container {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .logo-text p {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 75px;
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .dropdown-menu {
+        position: static;
+
+        box-shadow: none;
+
+        border: none;
+
+        width: 100%;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.open .dropdown-menu {
+        display: block;
+    }
+
+    .quick-links {
+        margin: 0;
+
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .quick-card {
+        border-bottom: 1px solid #eee;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2,1fr);
+
+        gap: 30px;
+    }
+
+    .stat {
+        border: none;
+    }
+
+    .department-grid,
+    .event-grid,
+    .leader-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .placement-banner {
+        grid-template-columns: 1fr;
+
+        padding: 35px 25px;
+    }
+
+    .salary {
+        grid-template-columns: 1fr;
+    }
+
+    .campus-side {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:500px) {
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .about-text h2,
+    .admission h2,
+    .contact-info h2 {
+        font-size: 32px;
+    }
+
+    .quick-links {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     TOP BAR
+========================================================= -->
+
+<div class="topbar">
+
+    <div class="topbar-container">
+
+        <div>
+            📞 +91 95420 42666
+            &nbsp; | &nbsp;
+            ✉ info@kpritech.ac.in
+        </div>
+
+        <div>
+            <a href="#admission">Admissions 2026-27</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+<nav class="navbar">
+
+    <a href="#home" class="logo-area">
+
+        <div class="logo">
+            KPR
+        </div>
+
+        <div class="logo-text">
+
+            <h2>KPRIT</h2>
+
+            <p>
+                Kommuri Pratap Reddy Institute of Technology
+            </p>
+
+        </div>
+
+    </a>
+
+
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="#home">Home</a>
+        </li>
+
+        <li class="dropdown">
+
+            <a href="#about">
+                About ▾
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li>
+                    <a href="#about">Overview</a>
+                </li>
+
+                <li>
+                    <a href="#about">Vision & Mission</a>
+                </li>
+
+                <li>
+                    <a href="#leadership">Leadership</a>
+                </li>
+
+                <li>
+                    <a href="#about">Accreditations</a>
+                </li>
+
+            </ul>
+
+        </li>
+
+
+        <li class="dropdown">
+
+            <a href="#departments">
+                Departments ▾
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li><a href="#departments">CSE</a></li>
+
+                <li><a href="#departments">CSE AI & ML</a></li>
+
+                <li><a href="#departments">CSE Data Science</a></li>
+
+                <li><a href="#departments">ECE</a></li>
+
+                <li><a href="#departments">Civil</a></li>
+
+                <li><a href="#departments">Humanities & Sciences</a></li>
+
+            </ul>
+
+        </li>
+
+
+        <li>
+            <a href="#admission">Admissions</a>
+        </li>
+
+        <li>
+            <a href="#placements">Placements</a>
+        </li>
+
+        <li>
+            <a href="#campus">Campus Life</a>
+        </li>
+
+        <li>
+            <a href="#contact">Contact</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            AUTONOMOUS INSTITUTION
+        </span>
+
+        <h1>
+            Building the
+            <span>Engineers</span>
+            of Tomorrow
+        </h1>
+
+        <p>
+            Welcome to Kommuri Pratap Reddy Institute of Technology —
+            empowering students through technical education,
+            innovation, research, industry exposure and
+            skill development.
+        </p>
+
+        <a href="#admission" class="btn">
+            Apply Now
+        </a>
+
+        <a href="#about" class="btn btn-outline">
+            Discover KPRIT
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     QUICK LINKS
+========================================================= -->
+
+<div class="quick-links">
+
+    <a href="#admission" class="quick-card">
+
+        <div class="icon">🎓</div>
+
+        <h3>Admissions</h3>
+
+        <p>Explore admission opportunities</p>
+
+    </a>
+
+
+    <a href="#departments" class="quick-card">
+
+        <div class="icon">📚</div>
+
+        <h3>Programs</h3>
+
+        <p>Explore our engineering programs</p>
+
+    </a>
+
+
+    <a href="#placements" class="quick-card">
+
+        <div class="icon">💼</div>
+
+        <h3>Placements</h3>
+
+        <p>Career and industry opportunities</p>
+
+    </a>
+
+
+    <a href="#campus" class="quick-card">
+
+        <div class="icon">🏫</div>
+
+        <h3>Campus Life</h3>
+
+        <p>Experience life at KPRIT</p>
+
+    </a>
+
+</div>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+    <div class="about-grid">
+
+        <div class="about-image"></div>
+
+
+        <div class="about-text">
+
+            <div class="section-heading" style="text-align:left;margin-bottom:20px;">
+
+                <span class="small">
+                    ABOUT KPRIT
+                </span>
+
+                <h2>
+                    A Place to
+                    <span>Learn & Lead</span>
+                </h2>
+
+            </div>
+
+
+            <p>
+                Kommuri Pratap Reddy Institute of Technology
+                is an autonomous engineering institution focused
+                on excellence in technical education, innovation
+                and professional development.
+            </p>
+
+            <p>
+                The institution provides students with a supportive
+                academic environment, modern infrastructure,
+                laboratories, industry interaction and opportunities
+                for research and entrepreneurship.
+            </p>
+
+
+            <ul class="about-list">
+
+                <li>
+                    Affiliated to JNTUH
+                </li>
+
+                <li>
+                    Approved by AICTE
+                </li>
+
+                <li>
+                    NAAC A Grade
+                </li>
+
+                <li>
+                    NBA Accredited Programs
+                </li>
+
+                <li>
+                    Industry-focused technical education
+                </li>
+
+            </ul>
+
+
+            <a href="#contact" class="btn">
+                Know More
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     STATS
+========================================================= -->
+
+<section class="stats">
+
+<div class="stats-grid">
+
+    <div class="stat">
+
+        <h2>22+</h2>
+
+        <p>
+            Acre Campus
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>630+</h2>
+
+        <p>
+            Approved Intake
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>51</h2>
+
+        <p>
+            Laboratories
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>54 LPA</h2>
+
+        <p>
+            Highest Reported Package
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     DEPARTMENTS
+========================================================= -->
+
+<section class="departments" id="departments">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="small">
+            ACADEMICS
+        </span>
+
+        <h2>
+            Our
+            <span>Departments</span>
+        </h2>
+
+        <p>
+            Discover programs designed to build strong technical
+            foundations and industry-ready skills.
+        </p>
+
+    </div>
+
+
+    <div class="department-grid">
+
+
+        <div class="department">
+
+            <div class="department-top">
+                💻
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    Computer Science & Engineering
+                </h3>
+
+                <p>
+                    Build strong foundations in computing,
+                    software engineering, algorithms and
+                    modern technologies.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="department">
+
+            <div class="department-top">
+                🤖
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    CSE – Artificial Intelligence & Machine Learning
+                </h3>
+
+                <p>
+                    Learn artificial intelligence, machine learning,
+                    data-driven systems and intelligent applications.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="department">
+
+            <div class="department-top">
+                📊
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    CSE – Data Science
+                </h3>
+
+                <p>
+                    Develop skills in data analytics, statistics,
+                    programming and data-driven decision making.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="department">
+
+            <div class="department-top">
+                📡
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    Electronics & Communication Engineering
+                </h3>
+
+                <p>
+                    Explore electronics, communication systems,
+                    embedded technologies and digital systems.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="department">
+
+            <div class="department-top">
+                🏗️
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    Civil Engineering
+                </h3>
+
+                <p>
+                    Study infrastructure, construction,
+                    structural engineering and sustainable development.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="department">
+
+            <div class="department-top">
+                🔬
+            </div>
+
+            <div class="department-content">
+
+                <h3>
+                    Humanities & Sciences
+                </h3>
+
+                <p>
+                    Strengthen the mathematics, science,
+                    communication and foundational skills
+                    needed for engineering education.
+                </p>
+
+                <a href="#">
+                    Explore Department →
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     ADMISSION
+========================================================= -->
+
+<section class="admission" id="admission">
+
+<div class="container">
+
+    <div class="admission-grid">
+
+
+        <div>
+
+            <div class="section-heading"
+                 style="text-align:left;margin-bottom:20px;">
+
+                <span class="small"
+                      style="color:#f6b51b;">
+                    ADMISSIONS 2026-27
+                </span>
+
+            </div>
+
+            <h2>
+                Start Your
+                <span>Engineering Journey</span>
+            </h2>
+
+            <p>
+                Explore undergraduate engineering programs,
+                admission pathways and opportunities at KPRIT.
+            </p>
+
+            <a href="#contact" class="btn">
+                Enquire Now
+            </a>
+
+        </div>
+
+
+        <div class="admission-box">
+
+            <h3>
+                Admission Highlights
+            </h3>
+
+            <ul>
+
+                <li>
+                    B.Tech – 4 Year Programs
+                </li>
+
+                <li>
+                    EAPCET / Convener Quota
+                </li>
+
+                <li>
+                    Management / NRI Quota
+                </li>
+
+                <li>
+                    Lateral Entry Admissions
+                </li>
+
+                <li>
+                    Application assistance
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     EVENTS
+========================================================= -->
+
+<section class="events" id="events">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="small">
+            CAMPUS HAPPENINGS
+        </span>
+
+        <h2>
+            Latest
+            <span>Events</span>
+        </h2>
+
+        <p>
+            Stay connected with technical festivals,
+            student activities, orientation programs
+            and campus events.
+        </p>
+
+    </div>
+
+
+    <div class="event-grid">
+
+
+        <div class="event">
+
+            <div class="event-image"></div>
+
+            <div class="event-content">
+
+                <span class="event-date">
+                    2026
+                </span>
+
+                <h3>
+                    Orientation Day
+                </h3>
+
+                <p>
+                    Welcome new students and begin an exciting
+                    academic journey at KPRIT.
+                </p>
+
+                <a href="#" class="btn">
+                    View Event
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="event">
+
+            <div class="event-image"></div>
+
+            <div class="event-content">
+
+                <span class="event-date">
+                    2026
+                </span>
+
+                <h3>
+                    Aarohan
+                </h3>
+
+                <p>
+                    A vibrant student-focused celebration featuring
+                    activities, creativity and campus participation.
+                </p>
+
+                <a href="#" class="btn">
+                    View Event
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="event">
+
+            <div class="event-image"></div>
+
+            <div class="event-content">
+
+                <span class="event-date">
+                    2026
+                </span>
+
+                <h3>
+                    Tech Fest
+                </h3>
+
+                <p>
+                    Discover technology, innovation, projects,
+                    competitions and student talent.
+                </p>
+
+                <a href="#" class="btn">
+                    View Event
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     CAMPUS LIFE
+========================================================= -->
+
+<section class="campus" id="campus">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="small">
+            CAMPUS EXPERIENCE
+        </span>
+
+        <h2>
+            Life at
+            <span>KPRIT</span>
+        </h2>
+
+        <p>
+            A campus environment designed to support learning,
+            collaboration, wellbeing and student development.
+        </p>
+
+    </div>
+
+
+    <div class="campus-grid">
+
+
+        <div class="campus-main">
+
+            <div>
+
+                <h2>
+                    Campus in Harmony
+                    with Nature
+                </h2>
+
+                <p>
+                    A spacious campus with academic,
+                    recreational and student-support facilities.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="campus-side">
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    📖
+                </div>
+
+                <h3>
+                    Library
+                </h3>
+
+                <p>
+                    Learning resources and academic support
+                    for students and faculty.
+                </p>
+
+            </div>
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    🏠
+                </div>
+
+                <h3>
+                    Hostels
+                </h3>
+
+                <p>
+                    Hostel facilities for boys and girls
+                    within the campus.
+                </p>
+
+            </div>
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    🍽️
+                </div>
+
+                <h3>
+                    Cafeteria
+                </h3>
+
+                <p>
+                    Comfortable food and refreshment facilities
+                    for the campus community.
+                </p>
+
+            </div>
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    🏃
+                </div>
+
+                <h3>
+                    Sports
+                </h3>
+
+                <p>
+                    Sports and recreational opportunities
+                    for students.
+                </p>
+
+            </div>
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    🚌
+                </div>
+
+                <h3>
+                    Transport
+                </h3>
+
+                <p>
+                    Transportation facilities connecting
+                    students with surrounding areas.
+                </p>
+
+            </div>
+
+
+            <div class="facility">
+
+                <div class="facility-icon">
+                    🏥
+                </div>
+
+                <h3>
+                    Medical Centre
+                </h3>
+
+                <p>
+                    Campus medical support for student wellbeing.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     PLACEMENTS
+========================================================= -->
+
+<section class="placements" id="placements">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="small">
+            CAREER DEVELOPMENT
+        </span>
+
+        <h2>
+            Training &
+            <span>Placements</span>
+        </h2>
+
+        <p>
+            Career guidance, training, corporate interaction
+            and placement opportunities help students prepare
+            for professional careers.
+        </p>
+
+    </div>
+
+
+    <div class="placement-banner">
+
+
+        <div>
+
+            <h2>
+                Build Your
+                <span>Career</span>
+            </h2>
+
+            <p>
+                KPRIT's placement ecosystem focuses on technical
+                skills, communication, aptitude, interview
+                preparation and industry interaction.
+            </p>
+
+            <a href="#contact" class="btn">
+                Placement Enquiry
+            </a>
+
+        </div>
+
+
+        <div class="salary">
+
+
+            <div class="salary-card">
+
+                <strong>
+                    54 LPA
+                </strong>
+
+                <span>
+                    Highest reported package
+                </span>
+
+            </div>
+
+
+            <div class="salary-card">
+
+                <strong>
+                    5 LPA
+                </strong>
+
+                <span>
+                    Reported average package
+                </span>
+
+            </div>
+
+
+            <div class="salary-card">
+
+                <strong>
+                    3 LPA
+                </strong>
+
+                <span>
+                    Reported minimum package
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     LEADERSHIP
+========================================================= -->
+
+<section class="leadership" id="leadership">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="small">
+            LEADERSHIP
+        </span>
+
+        <h2>
+            Academic
+            <span>Leadership</span>
+        </h2>
+
+        <p>
+            Experienced academic and administrative leadership
+            supporting institutional development.
+        </p>
+
+    </div>
+
+
+    <div class="leader-grid">
+
+
+        <div class="leader">
+
+            <div class="leader-avatar">
+                👨‍🏫
+            </div>
+
+            <h3>
+                Dr. C. Raja Gopal Reddy
+            </h3>
+
+            <p>
+                Dean Academics
+            </p>
+
+        </div>
+
+
+        <div class="leader">
+
+            <div class="leader-avatar">
+                👨‍🔬
+            </div>
+
+            <h3>
+                Dr. Rajesh Banala
+            </h3>
+
+            <p>
+                Dean R&D
+            </p>
+
+        </div>
+
+
+        <div class="leader">
+
+            <div class="leader-avatar">
+                👨‍💼
+            </div>
+
+            <h3>
+                Dr. C. Bagath Basha
+            </h3>
+
+            <p>
+                Dean IQAC
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+    <div class="contact-grid">
+
+
+        <div class="contact-info">
+
+            <div class="section-heading"
+                 style="text-align:left;margin-bottom:25px;">
+
+                <span class="small"
+                      style="color:#f6b51b;">
+                    GET IN TOUCH
+                </span>
+
+            </div>
+
+            <h2>
+                Contact
+                <span>KPRIT</span>
+            </h2>
+
+            <p>
+                Have questions about admissions, programs,
+                placements or campus life? Get in touch with us.
+            </p>
+
+
+            <div class="contact-item">
+
+                <div class="ci">
+                    📍
+                </div>
+
+                <div>
+
+                    <strong>
+                        Campus Address
+                    </strong>
+
+                    <p>
+                        Survey No. 1140, Ghanpur,
+                        Ghatkesar, Hyderabad,
+                        Telangana – 500088
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <div class="ci">
+                    📞
+                </div>
+
+                <div>
+
+                    <strong>
+                        Phone
+                    </strong>
+
+                    <p>
+                        +91 95420 42666
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <div class="ci">
+                    ✉️
+                </div>
+
+                <div>
+
+                    <strong>
+                        Email
+                    </strong>
+
+                    <p>
+                        info@kpritech.ac.in
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <h3>
+                Send an Enquiry
+            </h3>
+
+
+            <form onsubmit="submitForm(event)">
+
+                <input
+                    type="text"
+                    placeholder="Full Name"
+                    required
+                >
+
+
+                <input
+                    type="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+
+                <input
+                    type="tel"
+                    placeholder="Mobile Number"
+                    required
+                >
+
+
+                <select required>
+
+                    <option value="">
+                        Select Enquiry Type
+                    </option>
+
+                    <option>
+                        Admissions
+                    </option>
+
+                    <option>
+                        Departments
+                    </option>
+
+                    <option>
+                        Placements
+                    </option>
+
+                    <option>
+                        Hostel
+                    </option>
+
+                    <option>
+                        General
+                    </option>
+
+                </select>
+
+
+                <textarea
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+
+                <button class="btn" type="submit">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+<div class="footer-grid">
+
+
+    <div class="footer-col">
+
+        <h3>
+            KPRIT
+        </h3>
+
+        <p>
+            Kommuri Pratap Reddy Institute of Technology
+            is committed to excellence in engineering education,
+            innovation, research and skill development.
+        </p>
+
+    </div>
+
+
+    <div class="footer-col">
+
+        <h3>
+            Quick Links
+        </h3>
+
+        <ul>
+
+            <li>
+                <a href="#about">About KPRIT</a>
+            </li>
+
+            <li>
+                <a href="#departments">Departments</a>
+            </li>
+
+            <li>
+                <a href="#admission">Admissions</a>
+            </li>
+
+            <li>
+                <a href="#placements">Placements</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="footer-col">
+
+        <h3>
+            Student Life
+        </h3>
+
+        <ul>
+
+            <li>
+                <a href="#campus">Campus Life</a>
+            </li>
+
+            <li>
+                <a href="#events">Events</a>
+            </li>
+
+            <li>
+                <a href="#">Sports & Games</a>
+            </li>
+
+            <li>
+                <a href="#">Student Clubs</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="footer-col">
+
+        <h3>
+            Useful Links
+        </h3>
+
+        <ul>
+
+            <li>
+                <a href="https://kpritech.ac.in/"
+                   target="_blank">
+                    Official KPRIT Website
+                </a>
+            </li>
+
+            <li>
+                <a href="#">ERP Login</a>
+            </li>
+
+            <li>
+                <a href="#">Student Login</a>
+            </li>
+
+            <li>
+                <a href="#">Alumni</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+</div>
+
+
+<div class="copyright">
+
+    © 2026 KPRIT. All Rights Reserved.
+
+    <br>
+
+    Designed for educational/demo purposes.
+
+</div>
+
+</footer>
+
+
+<!-- =========================================================
+     MODAL
+========================================================= -->
+
+<div class="modal" id="successModal">
+
+    <div class="modal-box">
+
+        <span class="close"
+              onclick="closeModal()">
+            ×
+        </span>
+
+        <h2>
+            Thank You!
+        </h2>
+
+        <p>
+            Your enquiry has been submitted successfully.
+            Our admissions team will contact you soon.
+        </p>
+
+        <button class="btn"
+                onclick="closeModal()">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     BACK TO TOP
+========================================================= -->
+
+<button id="topBtn"
+        onclick="scrollToTop()">
+    ↑
+</button>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* ---------------------------------------------------------
+   MOBILE MENU
+--------------------------------------------------------- */
+
+function toggleMenu() {
+
+    const nav =
+        document.getElementById("navLinks");
+
+    nav.classList.toggle("active");
+
+}
+
+
+/* ---------------------------------------------------------
+   CLOSE MOBILE MENU
+--------------------------------------------------------- */
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        document
+        .getElementById("navLinks")
+        .classList.remove("active");
+
+    });
+
+});
+
+
+/* ---------------------------------------------------------
+   CONTACT FORM
+--------------------------------------------------------- */
+
+function submitForm(event) {
+
+    event.preventDefault();
+
+    document
+    .getElementById("successModal")
+    .classList.add("active");
+
+    event.target.reset();
+
+}
+
+
+/* ---------------------------------------------------------
+   CLOSE MODAL
+--------------------------------------------------------- */
+
+function closeModal() {
+
+    document
+    .getElementById("successModal")
+    .classList.remove("active");
+
+}
+
+
+/* ---------------------------------------------------------
+   CLOSE MODAL WHEN CLICKING OUTSIDE
+--------------------------------------------------------- */
+
+document
+.getElementById("successModal")
+.addEventListener("click", function(event) {
+
+    if (event.target === this) {
+
+        closeModal();
+
+    }
+
+});
+
+
+/* ---------------------------------------------------------
+   BACK TO TOP
+--------------------------------------------------------- */
+
+window.addEventListener("scroll", function() {
+
+    const button =
+        document.getElementById("topBtn");
+
+    if (window.scrollY > 500) {
+
+        button.style.display = "block";
+
+    } else {
+
+        button.style.display = "none";
+
+    }
+
+});
+
+
+function scrollToTop() {
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+/* ---------------------------------------------------------
+   DROPDOWN ON MOBILE
+--------------------------------------------------------- */
+
+document
+.querySelectorAll(".dropdown > a")
+.forEach(function(link) {
+
+    link.addEventListener("click", function(event) {
+
+        if (window.innerWidth <= 750) {
+
+            const parent =
+                this.parentElement;
+
+            parent.classList.toggle("open");
+
+            event.preventDefault();
+
+        }
+
+    });
+
+});
+
+
+</script>
+
+</body>
+</html>
